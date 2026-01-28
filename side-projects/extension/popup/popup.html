@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚔️ Tab Assassin</h1>
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-value" id="tab-count">0</span>
+        <span class="stat-label">Open Tabs</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="ram-usage">0 MB</span>
+        <span class="stat-label">Est. RAM</span>
+      </div>
+    </div>
+    
+    <div class="actions">
+      <button id="nuke-btn" class="btn btn-danger">
+        🔥 Nuke All Tabs
+      </button>
+      <button id="auto-close-btn" class="btn btn-primary">
+        ⏰ Auto-Close Old Tabs
+      </button>
+    </div>
+    
+    <div class="settings">
+      <label>
+        <input type="checkbox" id="whitelist-pinned"> Never close pinned tabs
+      </label>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
